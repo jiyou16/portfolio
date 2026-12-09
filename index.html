@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="김지유의 포트폴리오 - 프론트엔드 개발자">
+  <title>김지유 | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="주요 메뉴">
+      <a href="#hero" class="nav__logo">JIYOU<span>.</span></a>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button type="button" class="theme-toggle" aria-label="다크 모드 전환">🌙</button>
+        <button type="button" class="hamburger" aria-label="메뉴 열기" aria-controls="nav-menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero__inner">
+        <p class="hero__greeting">안녕하세요 👋</p>
+        <h1 class="hero__title">저는 <span class="sr-only">프론트엔드 개발자</span><span class="typing" aria-hidden="true">프론트엔드 개발자</span><br>김지유입니다.</h1>
+        <p class="hero__desc">사용자의 클릭 하나가 화면을 어떻게 바꾸는지 고민하며 웹을 만듭니다.</p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">프로젝트 보기</a>
+          <a href="#contact" class="btn btn--outline">연락하기</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about">
+        <img src="images/profile.svg" alt="김지유의 프로필 일러스트" class="about__img reveal" width="240" height="240">
+        <div class="about__text reveal">
+          <h2 class="section__title">About Me</h2>
+          <p>HTML, CSS, JavaScript 기초부터 차근차근 쌓아가고 있는 개발자 김지유입니다. 프레임워크 없이 DOM과 이벤트를 직접 다루며 웹이 동작하는 원리를 익히고 있습니다.</p>
+          <p>Python으로 퀴즈 게임을 만들고, 이미지 분류 과제를 수행하며 문제를 작게 쪼개 해결하는 습관을 길렀습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title reveal">Skills</h2>
+        <ul class="skills">
+          <li class="skill reveal"><span class="skill__icon" aria-hidden="true">🧱</span>HTML5</li>
+          <li class="skill reveal"><span class="skill__icon" aria-hidden="true">🎨</span>CSS3</li>
+          <li class="skill reveal"><span class="skill__icon" aria-hidden="true">⚡</span>JavaScript</li>
+          <li class="skill reveal"><span class="skill__icon" aria-hidden="true">🐍</span>Python</li>
+          <li class="skill reveal"><span class="skill__icon" aria-hidden="true">🌿</span>Git / GitHub</li>
+          <li class="skill reveal"><span class="skill__icon" aria-hidden="true">🎮</span>Unreal Engine</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section__title reveal">Projects</h2>
+        <div class="filters" role="group" aria-label="언어별 필터"></div>
+        <div class="projects" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title reveal">Contact</h2>
+        <form class="form reveal" novalidate>
+          <div class="form__group">
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" autocomplete="name">
+            <p class="form__error" id="name-error"></p>
+          </div>
+          <div class="form__group">
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+            <p class="form__error" id="email-error"></p>
+          </div>
+          <div class="form__group">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+            <p class="form__error" id="message-error"></p>
+          </div>
+          <button type="submit" class="btn btn--primary">보내기</button>
+          <p class="form__success" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 김지유. All rights reserved.</p>
+      <ul class="footer__social">
+        <li><a href="https://github.com/jiyou16" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top" aria-label="맨 위로 이동">↑</button>
+</body>
+</html>
