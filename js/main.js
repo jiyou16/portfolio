@@ -220,7 +220,7 @@ form.addEventListener('submit', (event) => {
     return;
   }
   const { value: name } = form.elements.name;
-  successEl.textContent = `${name.trim()}님, 메시지가 전송되었습니다. 감사합니다!`;
+  successEl.textContent = `${name.trim()}님, 입력 내용이 확인되었습니다. 감사합니다!`;
   form.reset();
   fields.forEach((field) => field.classList.remove('invalid'));
 });

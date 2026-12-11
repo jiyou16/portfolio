@@ -274,7 +274,7 @@ button { font: inherit; cursor: pointer; }
 
   .hamburger { display: none; }
   .nav__menu {
-    position: static;
+    position: static; margin-left: auto;
     flex-direction: row;
     gap: var(--space-xs);
     max-height: none; visibility: visible; overflow: visible;
